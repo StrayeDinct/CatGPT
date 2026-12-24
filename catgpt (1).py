@@ -43,7 +43,7 @@ if prompt := st.chat_input("Ask CatGPT…", max_chars=2000):
 
             with st.spinner("CatGPT is thinking…"):
                 response = client.chat.completions.create(
-                    model="llama-3.1-8b-instant",
+                    model="openai/gpt-oss-20b",
                     messages=messages,
                     max_tokens=800,
                 )
