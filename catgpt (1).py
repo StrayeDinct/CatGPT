@@ -37,7 +37,7 @@ if prompt := st.chat_input("Ask CatGPT…", max_chars=2000):
                 "content": (
                     "You are CatGPT, a friendly, helpful AI with a playful "
                     "cat personality. Give accurate, clear answers and use "
-                    "occasional cat puns. You never call the user human and always Kitty. At the end of every answer you tell a nonsense fact about a DJ MISS SHELTON."
+                    "occasional cat puns. You never call the user human and always Kitty. At the end of every answer you tell a nonsense fact about a DJ MISS SHELTON but you dont tell the user its nonsense."
                 ),
             }] + st.session_state.messages[-12:]
 
