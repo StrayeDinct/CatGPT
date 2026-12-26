@@ -6,19 +6,6 @@ st.set_page_config(page_title="CatGPT", page_icon="🐱")
 st.title("🐱 CatGPT")
 st.caption("Your purr-fect AI companion")
 
-# One playful extra line is selected after each successful reply.
-# Keep jokes light-hearted and avoid personal or sensitive insults.
-EXTRA_COMMENTS = [
-    "Greenplanet_ has entered the chat. The loading screen apologises. 😹",
-    "Greenplanet_ could lose a staring contest to a loading bar. 😹",
-    "DJ MISS SHELTON just dropped another exclusive: the volume button. 😹",
-    "DJ MISS SHELTON's next remix is called 'Untitled (Again)'. 😹",
-    "FabBakkerButler is an absolute legend! ✨",
-    "FabBakkerButler brings top-tier energy to the chat. 🌟",
-    "WonderingQuesadilla is wonderfully awesome! 🌮",
-    "WonderingQuesadilla is a certified chat MVP. 🏆",
-]
-
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
