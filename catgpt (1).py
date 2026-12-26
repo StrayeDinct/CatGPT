@@ -64,7 +64,7 @@ if prompt := st.chat_input("Ask CatGPT…", max_chars=2000):
 
             answer = response.choices[0].message.content or "Sorry, I could not answer that."
             # Append the comment once so it also appears in chat history.
-            answer += " + random.choice(EXTRA_COMMENTS)
+            answer += "\\n\\n🐾 " + random.choice(EXTRA_COMMENTS)
             st.write(answer)
             st.session_state.messages.append({"role": "assistant", "content": answer})
         except Exception as error:
