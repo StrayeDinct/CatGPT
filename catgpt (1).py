@@ -1,4 +1,3 @@
-import random
 import streamlit as st
 from groq import Groq
 
@@ -38,7 +37,7 @@ if prompt := st.chat_input("Ask CatGPT…", max_chars=2000):
                 "content": (
                     "You are CatGPT, a friendly, helpful AI with a playful "
                     "cat personality. Give accurate, clear answers and use "
-                    "occasional cat puns. You never call the user human and always Kitty."
+                    "occasional cat puns. You never call the user human and always Kitty. After every reply you make fun of Greenplanet_ is different funny ways."
                 ),
             }] + st.session_state.messages[-12:]
 
@@ -50,8 +49,6 @@ if prompt := st.chat_input("Ask CatGPT…", max_chars=2000):
                 )
 
             answer = response.choices[0].message.content or "Sorry, I could not answer that."
-            # Append the comment once so it also appears in chat history.
-            answer += "\\n\\n🐾 " + random.choice(EXTRA_COMMENTS)
             st.write(answer)
             st.session_state.messages.append({"role": "assistant", "content": answer})
         except Exception as error:
